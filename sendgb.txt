@@ -1,8 +1,6 @@
-scrcpy-devenv.zip:   https://www.sendgb.com/Djl0oNR4Vap
-scrcpy-devenv.z01:   https://www.sendgb.com/mJQMPr7BVaZ
-scrcpy-devenv.z02:   https://www.sendgb.com/0RWCUgLmDsE
-scrcpy-devenv.z03:   https://www.sendgb.com/ZmkNkHn4ntm
-scrcpy-devenv.z04:   https://www.sendgb.com/MUETqHuzdrx
-scrcpy-devenv.z05, scrcpy.zip:   https://www.sendgb.com/8F1zFZAicNS
-account.zip:   https://www.sendgb.com/u0sS0heoEHp
-headset-1.zip, headset-1.z01:   https://www.sendgb.com/3yF88YGTu5W
+scrcpy-devenv.z01, scrcpy-devenv.z02:  https://www.sendgb.com/c1NEBTDdXsv
+scrcpy-devenv.z03, scrcpy-devenv.z04:  https://www.sendgb.com/1XCFq6Wy51c
+scrcpy-devenv.z05, scrcpy-devenv.zip, scrcpy.zip:   https://www.sendgb.com/GTK648LdPaM
+account.zip, headset-1.zip, headset-1.z01:   https://www.sendgb.com/2idlD83tOoS
+
+
